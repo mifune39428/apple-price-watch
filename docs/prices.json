@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-07T03:39:52+09:00",
+ "updated": "2026-12-01T14:18:01+09:00",
  "source": "Apple Store（日本）",
  "families": [
   {
@@ -4529,6 +4529,18 @@
    "price_since": "2026-09-10"
   },
   {
+   "id": "MLH34X/A",
+   "part": "MLH34X/A",
+   "family": "apple-watch",
+   "family_label": "Apple Watch",
+   "category": "Apple Watch",
+   "url": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+   "name": "42mm / 新しい仕上げ チタニウム / Natural Red / GPS + Cellularモ‍デ‍ル",
+   "price": 125800,
+   "first_seen": "2026-12-01",
+   "price_since": "2026-12-01"
+  },
+  {
    "id": "MJJP4X/A",
    "part": "MJJP4X/A",
    "family": "apple-watch",
@@ -4551,6 +4563,18 @@
    "price": 134800,
    "first_seen": "2026-09-10",
    "price_since": "2026-09-10"
+  },
+  {
+   "id": "MLH54X/A",
+   "part": "MLH54X/A",
+   "family": "apple-watch",
+   "family_label": "Apple Watch",
+   "category": "Apple Watch",
+   "url": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+   "name": "46mm / 新しい仕上げ チタニウム / Natural Red / GPS + Cellularモ‍デ‍ル",
+   "price": 134800,
+   "first_seen": "2026-12-01",
+   "price_since": "2026-12-01"
   },
   {
    "id": "MJJT4X/A",
@@ -4805,6 +4829,18 @@
    "price_since": "2026-08-14"
   },
   {
+   "id": "MKU14ZA/A",
+   "part": "MKU14ZA/A",
+   "family": "airpods-max",
+   "family_label": "AirPods Max",
+   "category": "AirPods",
+   "url": "https://www.apple.com/jp/shop/buy-airpods/airpods-max",
+   "name": "シルバー(RED)",
+   "price": 89800,
+   "first_seen": "2026-12-01",
+   "price_since": "2026-12-01"
+  },
+  {
    "id": "MFHP4J/A",
    "part": "MFHP4J/A",
    "family": "airpods-pro-3",
@@ -4923,9 +4959,73 @@
    "price": 24800,
    "first_seen": "2026-11-07",
    "price_since": "2026-11-07"
+  },
+  {
+   "id": "ML5M4J/A",
+   "part": "ML5M4J/A",
+   "family": "homepod-mini",
+   "family_label": "Homepod Mini",
+   "category": "その他",
+   "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini",
+   "name": "レッド",
+   "price": 24800,
+   "first_seen": "2026-12-01",
+   "price_since": "2026-12-01"
   }
  ],
  "events": [
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "sku": "ML5M4J/A",
+   "family": "homepod-mini",
+   "family_label": "Homepod Mini",
+   "category": "その他",
+   "name": "レッド",
+   "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini",
+   "old_price": null,
+   "new_price": 24800,
+   "diff": null
+  },
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "sku": "MLH54X/A",
+   "family": "apple-watch",
+   "family_label": "Apple Watch",
+   "category": "Apple Watch",
+   "name": "46mm / 新しい仕上げ チタニウム / Natural Red / GPS + Cellularモ‍デ‍ル",
+   "url": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+   "old_price": null,
+   "new_price": 134800,
+   "diff": null
+  },
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "sku": "MLH34X/A",
+   "family": "apple-watch",
+   "family_label": "Apple Watch",
+   "category": "Apple Watch",
+   "name": "42mm / 新しい仕上げ チタニウム / Natural Red / GPS + Cellularモ‍デ‍ル",
+   "url": "https://www.apple.com/jp/shop/buy-watch/apple-watch",
+   "old_price": null,
+   "new_price": 125800,
+   "diff": null
+  },
+  {
+   "date": "2026-12-01",
+   "type": "new",
+   "sku": "MKU14ZA/A",
+   "family": "airpods-max",
+   "family_label": "AirPods Max",
+   "category": "AirPods",
+   "name": "シルバー(RED)",
+   "url": "https://www.apple.com/jp/shop/buy-airpods/airpods-max",
+   "old_price": null,
+   "new_price": 89800,
+   "diff": null
+  },
   {
    "date": "2026-11-07",
    "type": "new",
